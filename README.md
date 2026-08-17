@@ -1,29 +1,221 @@
 # Sérgio Cardoso
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=601DF7&width=435&lines=Turning+Ideas+into+Fullstack+Experiences)](https://git.io/typing-svg)
+### Full-stack Software Engineer · AI · Data · Automation
 
-<a href="[https://www.buymeacoffee.com/absatyaprakash](https://www.buymeacoffee.com/sergiocardoso)" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
+**I turn complex problems into reliable software — from data pipelines and AI automation to web and mobile products.**
 
-### Quick Introduction
-- Fullstack Developer
-- Currently employed at JOTA Jornalismo
-- Passionate about technology and innovation
-- Advocate for the Open Source community
-- Enthusiast of 3D projects (Games, VR, 3D Printing)
+📍 São Paulo, Brazil  
+💼 Software Engineer at **JOTA Jornalismo**  
+🚀 Building products and experiments at **Flokin**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/absatyaprakash/](https://www.linkedin.com/in/sergiocardososp/))
+[Website](https://sergiocardoso.dev) · [LinkedIn](https://www.linkedin.com/in/sergiocardososp/) · [Email](mailto:contato@sergiocardoso.org)
 
-⤷ (english) Fullstack developer specialized in React, TypeScript, NextJS, and GraphQL. I build scalable and interactive web applications using the latest technologies. Experience in React for high-quality interfaces, TypeScript for static typing, NextJS for server-rendered apps, and GraphQL for both frontend and backend using NodeJS, PHP, and Python. Offering a complete and optimized user experience.
+---
 
-⤷ (portuguese) Desenvolvedor fullstack especializado em React, TypeScript, NextJS, GraphQL. Construo aplicativos web escaláveis e interativos com as tecnologias mais recentes. Experiência em React para interfaces de alta qualidade, TypeScript para tipagem estática, NextJS para aplicativos server-rendered e GraphQL
+## About me
 
- <a aligh="left" href="https://sergiocardoso.dev" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/socials/globe.svg" alt="Website" width="22" height="22" /></a> <a aligh="left" href="mailto:contato@sergiocardoso.org" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/socials/at.svg" alt="Email" width="22" height="22" /></a> <a aligh="left" href="https://twitter.com/sergiocardoso" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/socials/twitter.svg" alt="Twitter" width="22" height="22" /></a> <a aligh="left" href="https://www.linkedin.com/in/sergiocardososp" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/socials/linkedin.svg" alt="LinkedIn" width="22" height="22" /></a>  
+I'm a full-stack software engineer focused on building **real production systems** where software, data, automation and artificial intelligence meet.
 
-⚐ Based in São Paulo, SP
+I work across the entire product lifecycle — from understanding the problem and designing the solution to implementation, infrastructure, observability, testing and production.
 
-ϟ Currently Fullstack Developer
+My work spans web applications, backend systems, data pipelines, mobile apps, cloud infrastructure and AI-assisted workflows.
 
+I care deeply about:
 
+- simple and maintainable architecture;
+- small and verifiable changes;
+- tests, logs and metrics as evidence;
+- production reliability;
+- clear technical decisions;
+- using AI to accelerate engineering without replacing engineering judgment.
 
- ## Skills
-   <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/core/csharp.svg" alt="C#" width="25" height="25" /></a> <a href="https://www.java.com" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/core/java.svg" alt="Java" width="25" height="25" /></a> <a href="https://www.javascript.com" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/core/javascript.svg" alt="JavaScript" width="25" height="25" /></a> <a href="https://www.php.net" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/core/php.svg" alt="PHP" width="25" height="25" /></a> <a href="https://www.python.org" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/core/python.svg" alt="Python" width="25" height="25" /></a> <a href="https://www.typescriptlang.org" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/core/typescript.svg" alt="Typescript" width="25" height="25" /></a>  <a href="https://html.com/html5/" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/frontend/html5.svg" alt="HTML5" width="25" height="25" /></a> <a href="https://css3.com" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/frontend/css3.svg" alt="CSS3" width="25" height="25" /></a> <a href="https://reactjs.org" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/frontend/react.svg" alt="React" width="25" height="25" /></a> <a href="https://vuejs.org" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/frontend/vue.svg" alt="Vue" width="25" height="25" /></a> <a href="https://angularjs.org" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/frontend/angular.svg" alt="Angular" width="25" height="25" /></a> <a href="https://nextjs.org" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/frontend/nextjs.svg" alt="NextJS" width="25" height="25" /></a> <a href="https://jquery.com" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/frontend/jquery.svg" alt="JQuery" width="25" height="25" /></a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/frontend/sass.svg" alt="SASS" width="25" height="25" /></a> <a href="http://tailwindcss.com" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/frontend/tailwind.svg" alt="Tailwind" width="25" height="25" /></a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/frontend/bootstrap.svg" alt="Bootstrap" width="25" height="25" /></a> <a href="https://mui.com/material-ui/" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/frontend/mui.svg" alt="Material UI" width="25" height="25" /></a> <a href="https://redux.js.org" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/frontend/redux.svg" alt="Redux" width="25" height="25" /></a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/frontend/webpack.svg" alt="Webpack" width="25" height="25" /></a> <a href="https://babeljs.io" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/frontend/babel.svg" alt="Babel" width="25" height="25" /></a> <a href="http://vitejs.dev/" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/frontend/vite.svg" alt="Vite" width="25" height="25" /></a>  <a href="https://nodejs.org" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/backend/nodejs.svg" alt="NodeJS" width="25" height="25" /></a> <a href="http://expressjs.com" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/backend/express.svg" alt="Express" width="25" height="25" /></a> <a href="https://graphql.org" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/backend/graphql.svg" alt="GraphQL" width="25" height="25" /></a> <a href="https://www.mongodb.com" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/backend/mongodb.svg" alt="Mongo DB" width="25" height="25" /></a> <a href="https://www.mysql.com" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/backend/mysql.svg" alt="MySQL" width="25" height="25" /></a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/backend/postgresql.svg" alt="PostgreSQL" width="25" height="25" /></a> <a href="https://firebase.google.com" target="_blank" rel="noreferrer noopener"><img src="https://raw.githubusercontent.com/0xShapeShifter/dev-story/master/public/images/skills/backend/firebase.svg" alt="Firebase" width="25" height="25" /></a> 
+---
+
+## What I work with
+
+### Web & Backend
+
+**TypeScript · React · Next.js · Node.js · Python · APIs · GraphQL**
+
+Building interactive applications, backend services and production APIs.
+
+### Data & Automation
+
+**PostgreSQL · ETL · Data ingestion · Processing pipelines · Automation**
+
+Turning fragmented and external data sources into reliable, structured systems.
+
+### AI Engineering
+
+**LLMs · AI Agents · Document processing · Intelligent monitoring · Workflow automation**
+
+Using AI as part of real software systems — not just isolated demos.
+
+### Mobile
+
+**Flutter · Firebase · Analytics · AdMob · App Store · Google Play**
+
+Building and shipping mobile products from development through store distribution.
+
+### Cloud & Production
+
+**Google Cloud Platform · Docker · CI/CD · Observability · Monitoring**
+
+Running software where reliability, debugging and operational visibility matter.
+
+---
+
+# Selected Work
+
+## JOTA Jornalismo
+
+I work on production systems at the intersection of **journalism, data and technology**.
+
+My work includes areas such as:
+
+- data ingestion and ETL pipelines;
+- public and institutional data processing;
+- intelligent monitoring and automation;
+- AI-assisted editorial workflows;
+- scalable web applications;
+- cloud infrastructure;
+- observability and production reliability.
+
+I particularly enjoy problems where large amounts of information need to be transformed into something **reliable, searchable and actionable**.
+
+---
+
+## Flokin
+
+Flokin is my product and experimentation lab.
+
+I use it to build products, test hypotheses and learn from both successful and failed experiments.
+
+### Precivo
+
+Mobile-first pricing and profitability tool for makers and small producers.
+
+The goal is simple:
+
+> Selling is not the same as making a profit.
+
+Precivo helps users understand costs, margins and profitability without requiring complex spreadsheets.
+
+### Healthy Chew
+
+A Flutter mobile application designed around guided meal pacing.
+
+The project involves mobile UX, local persistence, analytics, monetization, release automation and production deployment to the app stores.
+
+### Caminho Solo
+
+A content and experimentation platform about artificial intelligence, automation and building businesses as a solo entrepreneur.
+
+### Engineering with AI Agents
+
+I actively experiment with AI-assisted software engineering using tools such as Claude Code, Codex and other coding agents.
+
+My focus is not simply generating more code.
+
+I'm interested in making agents understand repositories better, estimate impact before modifying systems, follow engineering constraints and validate their work with real evidence.
+
+---
+
+# How I Engineer
+
+```text
+Understand the problem
+        ↓
+Find the smallest useful solution
+        ↓
+Map the impact
+        ↓
+Implement incrementally
+        ↓
+Test and observe
+        ↓
+Verify with evidence
+        ↓
+Document what was learned
+```
+
+Some principles I try to follow:
+
+**Problem before feature.**  
+Understanding why something should exist comes before deciding how to build it.
+
+**MVP before architecture.**  
+Complex architecture should solve demonstrated complexity, not hypothetical complexity.
+
+**Evidence before confidence.**  
+A feature is not finished because the code looks correct. Tests, logs, builds and real behavior matter.
+
+**Observability is part of the product.**  
+Production software needs to explain what it is doing when something goes wrong.
+
+**AI accelerates engineering. It doesn't replace verification.**  
+Agents can investigate, implement and review. Running software and evidence remain the source of truth.
+
+---
+
+# Core Stack
+
+```text
+TypeScript      React          Next.js
+Python          Flutter        PostgreSQL
+Node.js         GCP            Docker
+Firebase        GitHub Actions AI / LLMs
+```
+
+<details>
+<summary><strong>Other technologies I've worked with</strong></summary>
+
+<br />
+
+JavaScript · PHP · Java · C# · Vue · Angular · Express · GraphQL · MySQL · MongoDB · Tailwind CSS · Material UI · Sass · Vite · Webpack · Redux and others.
+
+Technology changes.
+
+The ability to understand systems, debug problems and learn new tools matters more.
+
+</details>
+
+---
+
+# Beyond Software
+
+I'm also interested in:
+
+- 3D printing and digital fabrication;
+- 3D modeling;
+- generative AI;
+- product experimentation;
+- independent software businesses;
+- automation;
+- open-source technology.
+
+A lot of what I learn outside traditional software engineering eventually finds its way back into the software I build.
+
+---
+
+# Building, Learning, Shipping
+
+I like building things.
+
+Some work.
+
+Some fail.
+
+Both are useful.
+
+I document not only **what worked**, but also **what didn't work and why**.
+
+Because good engineering isn't just knowing how to build more.
+
+Sometimes it's understanding what **not** to build next.
+
+---
+
+### Let's connect
+
+[🌎 Website](https://sergiocardoso.dev) · [💼 LinkedIn](https://www.linkedin.com/in/sergiocardososp/) · [✉️ Email](mailto:contato@sergiocardoso.org)
